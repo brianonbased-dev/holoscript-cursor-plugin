@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "holoscript": {
+      "url": "https://mcp.holoscript.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${HOLOSCRIPT_API_KEY}"
+      }
+    }
+  }
+}

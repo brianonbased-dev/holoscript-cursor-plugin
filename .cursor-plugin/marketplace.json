@@ -1,0 +1,26 @@
+{
+  "name": "holoscript",
+  "owner": {
+    "name": "HoloScript"
+  },
+  "metadata": {
+    "description": "HoloScript language, compile, and Absorb plugins for Cursor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "holoscript",
+      "source": "plugins/holoscript",
+      "description": "Write, validate, generate, and compile HoloScript from Cursor via the hosted MCP",
+      "category": "Developer Tools",
+      "tags": ["holoscript", "mcp", "3d", "simulation", "compile"]
+    },
+    {
+      "name": "holoabsorb",
+      "source": "plugins/holoabsorb",
+      "description": "Ask questions about a codebase with HoloAbsorb GraphRAG",
+      "category": "Developer Tools",
+      "tags": ["absorb", "rag", "codebase", "mcp"]
+    }
+  ]
+}

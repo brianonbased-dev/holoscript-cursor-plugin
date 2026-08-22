@@ -1,0 +1,16 @@
+---
+description: How to author and check HoloScript source in this workspace
+globs: "**/*.{holo,hs,hsplus}"
+alwaysApply: false
+---
+
+When editing `.holo`, `.hs`, or `.hsplus` files:
+
+- Treat HoloScript as a language. Do not regex-parse it or invent syntax.
+- Validate with the connected **holoscript** MCP (`validate_holoscript` /
+  `validate_composition` / `hs_diagnostics`) before claiming the file is valid.
+- Discover compile targets with `list_export_targets` or `tools/list`. Never
+  hardcode a compiler list or tool count.
+- Pass source to hosted tools as arguments. The hosted MCP cannot read local
+  absolute paths.
+- Do not put API keys, tokens, or `.env` values in source or in chat.

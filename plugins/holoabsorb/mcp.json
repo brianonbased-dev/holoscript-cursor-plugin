@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "holoabsorb": {
+      "url": "https://absorb.holoscript.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ABSORB_API_KEY}"
+      }
+    }
+  }
+}
