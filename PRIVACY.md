@@ -9,10 +9,6 @@ If you configure an API key, the **HoloScript** plugin sends tool calls to
 `https://mcp.holoscript.net/mcp`. Those requests can include source you
 choose to send. Treat that like any other cloud AI request.
 
-**HoloAbsorb** runs on your computer via `npx @holoscript/mcp-server`. It
-reads the workspace folder you point it at. It does not send that tree to
-Railway unless you separately call the hosted Absorb URL.
-
 ## What we do not do
 
 - This repository does not contain API keys.
@@ -22,7 +18,7 @@ Railway unless you separately call the hosted Absorb URL.
 
 ## Your controls
 
-- Do not install the plugin if you do not want Cursor talking to those hosts.
+- Do not install the plugin if you do not want Cursor talking to that host.
 - Remove the plugin, or clear the API key, to stop new calls.
 - Do not send secrets, wallet keys, or private credentials as tool arguments.
 

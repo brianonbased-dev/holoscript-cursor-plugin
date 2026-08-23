@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "holoabsorb": {
-      "command": "npx",
-      "args": ["-y", "@holoscript/mcp-server"]
-    }
-  }
-}

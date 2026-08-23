@@ -4,10 +4,14 @@ The plugin files are already built. Agents cannot finish the public listing
 because (1) GitHub login on this machine is expired, and (2) Cursor's official
 marketplace form is a legal agreement.
 
+This listing is **HoloScript only**. HoloAbsorb stays off the store until
+the product claims match the code.
+
 ## Status
 
-- Packaged: yes
-- Tested locally: copy into `~/.cursor/plugins/local` then reload Cursor
+- Packaged: yes (HoloScript language plugin)
+- HoloAbsorb: held — not in `marketplace.json`
+- Tested locally: copy `plugins/holoscript` into `~/.cursor/plugins/local` then reload Cursor
 - Public GitHub repo: blocked until `gh auth login`
 - [cursor.directory](https://cursor.directory/plugins/new): needs that GitHub URL
 - [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish): you click this
@@ -32,7 +36,7 @@ After the GitHub URL exists:
 
 1. Open https://cursor.directory/plugins/new
 2. Paste the repository URL
-3. Confirm the auto-detected plugins (`holoscript`, `holoabsorb`)
+3. Confirm the auto-detected plugin (`holoscript` only)
 
 ## 3. Official Cursor Marketplace (legal click — you)
 
@@ -62,13 +66,10 @@ After the GitHub URL exists:
 HoloScript is a language for spatial and simulation work. This plugin
 connects Cursor to the hosted HoloScript MCP so the agent can author
 `.holo` files, validate them, generate scenes from a description, and
-compile to live export targets. A second plugin in the same repo,
-HoloAbsorb, runs on the user's computer so it can scan the open
-workspace and answer questions with citations. Railway Absorb cannot
-see a laptop disk; that is why Absorb is local.
+compile to live export targets.
 
-The plugins are free. Hosted HoloScript MCP calls need an API key you
-set in Cursor → Plugins → Configure. No keys are stored in the repository.
+The plugin is free. Hosted MCP calls need an API key you set in
+Cursor → Plugins → Configure. No keys are stored in the repository.
 
 **Homepage:** https://holoscript.net
 
