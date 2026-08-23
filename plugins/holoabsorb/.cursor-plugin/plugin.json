@@ -1,8 +1,8 @@
 {
   "name": "holoabsorb",
   "displayName": "HoloAbsorb",
-  "version": "1.0.0",
-  "description": "Ask questions about a codebase with HoloAbsorb. Connects to the hosted Absorb MCP so agents can ingest a repo, search the graph, and answer with citations.",
+  "version": "1.0.1",
+  "description": "Ask questions about the project open in Cursor with HoloAbsorb. Runs Absorb on this machine so it can scan the local workspace, build a graph, and answer with citations.",
   "author": {
     "name": "HoloScript"
   },
@@ -15,16 +15,5 @@
     "graphrag",
     "mcp"
   ],
-  "logo": "assets/logo.svg",
-  "variables": {
-    "type": "object",
-    "properties": {
-      "ABSORB_API_KEY": {
-        "type": "string",
-        "title": "Absorb API key",
-        "description": "Bearer token for https://absorb.holoscript.net/mcp. Set this in Cursor under Plugins → Configure. The plugin does not store this value in the repository."
-      }
-    },
-    "required": ["ABSORB_API_KEY"]
-  }
+  "logo": "assets/logo.svg"
 }

@@ -1,10 +1,11 @@
 ---
 name: absorb
-description: Ingest a codebase into HoloAbsorb or ask a cited question
+description: Ingest the open workspace into HoloAbsorb or ask a cited question
 ---
 
-Use the **absorb** skill and the connected holoabsorb MCP.
+Use the **absorb** skill and the local holoabsorb MCP (this machine, not Railway).
 
-1. Check graph status.
-2. If nothing is ingested and the user named a repo, absorb it with the live ingest tool.
-3. If they asked a question, call `holo_ask_codebase` (or the live equivalent) and return citations.
+1. Check `holo_graph_status`.
+2. If nothing is ingested, call `holo_absorb_repo` with `rootDir` set to the
+   workspace folder Cursor has open.
+3. If they asked a question, call `holo_ask_codebase` and return citations.

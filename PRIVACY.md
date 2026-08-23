@@ -5,13 +5,13 @@ not collect telemetry by itself.
 
 ## What the hosted services see
 
-If you configure an API key, Cursor sends tool calls to:
+If you configure an API key, the **HoloScript** plugin sends tool calls to
+`https://mcp.holoscript.net/mcp`. Those requests can include source you
+choose to send. Treat that like any other cloud AI request.
 
-- `https://mcp.holoscript.net/mcp` (HoloScript plugin)
-- `https://absorb.holoscript.net/mcp` (HoloAbsorb plugin)
-
-Those requests can include source you choose to send, prompts, and repository
-text you ask Absorb to ingest. Treat that like any other cloud AI request.
+**HoloAbsorb** runs on your computer via `npx @holoscript/mcp-server`. It
+reads the workspace folder you point it at. It does not send that tree to
+Railway unless you separately call the hosted Absorb URL.
 
 ## What we do not do
 

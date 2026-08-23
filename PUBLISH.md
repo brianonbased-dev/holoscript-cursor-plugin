@@ -63,10 +63,12 @@ HoloScript is a language for spatial and simulation work. This plugin
 connects Cursor to the hosted HoloScript MCP so the agent can author
 `.holo` files, validate them, generate scenes from a description, and
 compile to live export targets. A second plugin in the same repo,
-HoloAbsorb, answers questions about a codebase with citations.
+HoloAbsorb, runs on the user's computer so it can scan the open
+workspace and answer questions with citations. Railway Absorb cannot
+see a laptop disk; that is why Absorb is local.
 
-The plugin is free. Hosted MCP calls need an API key you set in
-Cursor → Plugins → Configure. No keys are stored in the repository.
+The plugins are free. Hosted HoloScript MCP calls need an API key you
+set in Cursor → Plugins → Configure. No keys are stored in the repository.
 
 **Homepage:** https://holoscript.net
 

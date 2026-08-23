@@ -4,8 +4,9 @@ Install these plugins so Cursor can write, check, and compile HoloScript,
 and ask questions about a codebase with HoloAbsorb.
 
 This repository is a Cursor plugin marketplace (two plugins, one repo).
-The plugins are free. They talk to hosted HoloScript services. You set API
-keys in Cursor; this repo does not contain secrets.
+The plugins are free. HoloScript talks to the hosted language MCP (you set
+an API key in Cursor). HoloAbsorb runs on your computer and scans the
+folder you have open. This repo does not contain secrets.
 
 ## Plugins
 
@@ -26,20 +27,24 @@ fixed compiler list.
 
 What it adds:
 
-- Hosted MCP at `https://absorb.holoscript.net/mcp`
+- **Local** MCP: `npx -y @holoscript/mcp-server` (runs on your computer)
 - Skill + command: absorb
 
-Use it when you want Cursor to ingest a repo and answer questions with
-citations.
+Use it when you want Cursor to ingest **the folder you have open** and answer
+questions with citations. Absorb only sees the disk of the process that
+started it. Railway (`absorb.holoscript.net`) cannot scan your laptop; that
+host is for shared/cloud graphs, not this plugin.
+
+Needs Node.js. First run may download the MCP package.
 
 ## Install (this machine, while developing)
 
 1. Copy `plugins/holoscript` to `%USERPROFILE%\.cursor\plugins\local\holoscript`
 2. Copy `plugins/holoabsorb` to `%USERPROFILE%\.cursor\plugins\local\holoabsorb`
 3. Reload Cursor (**Developer: Reload Window**)
-4. Open **Customize → Plugins → Configure** and set:
-   - `HOLOSCRIPT_API_KEY` for HoloScript
-   - `ABSORB_API_KEY` for HoloAbsorb
+4. Open **Customize → Plugins → Configure** and set `HOLOSCRIPT_API_KEY`
+   for the HoloScript plugin. HoloAbsorb runs locally and does not need
+   that hosted key.
 
 Create a HoloScript token by registering a client at
 `https://mcp.holoscript.net/oauth/register`, then exchanging it for an access
@@ -50,7 +55,8 @@ keys into chat or into this repository.
 
 1. Open **Customize** in Cursor
 2. Search **HoloScript** or **HoloAbsorb**
-3. Install and set the API key under **Configure**
+3. Install. For HoloScript, set `HOLOSCRIPT_API_KEY` under **Configure**.
+   HoloAbsorb does not need a hosted key.
 
 Until the official listing is approved, you can also import this GitHub
 repository as a Team marketplace (**Dashboard → Plugins → Import from Repo**).
@@ -58,8 +64,8 @@ repository as a Team marketplace (**Dashboard → Plugins → Import from Repo**
 ## What this is not
 
 - Not a VS Code extension (that is a different store)
-- Not laptop-only tools, local MCP, or internal HoloMesh skills
-- Not a paid plugin. The install is free. Hosted features may still need a key.
+- Not internal laptop-only HoloMesh / founder skills
+- Not a paid plugin. The install is free. Hosted HoloScript features may still need a key.
 
 ## Privacy and support
 

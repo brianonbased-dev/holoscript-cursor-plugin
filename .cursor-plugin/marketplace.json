@@ -18,7 +18,7 @@
     {
       "name": "holoabsorb",
       "source": "plugins/holoabsorb",
-      "description": "Ask questions about a codebase with HoloAbsorb GraphRAG",
+      "description": "Scan the local Cursor workspace with HoloAbsorb and ask cited GraphRAG questions",
       "category": "Developer Tools",
       "tags": ["absorb", "rag", "codebase", "mcp"]
     }
