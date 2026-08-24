@@ -1,47 +1,48 @@
-# Publish packet — Joseph only needs the last click
+# Optional publish packet — only if we want strangers
 
-The plugin files are already built. Agents cannot finish the public listing
-because (1) GitHub login on this machine is expired, and (2) Cursor's official
-marketplace form is a legal agreement.
+Local use does not wait on this file. The plugins are already for Joseph and
+agents on this laptop. Marketplace is extra exposure for outside people and
+agents.
 
-This listing is **HoloScript only**. HoloAbsorb stays off the store until
-the product claims match the code.
+Do this only if we choose to list publicly, and only after a local pass
+([TEST.md](TEST.md)). Agents cannot finish a public listing: GitHub login
+may be expired, and Cursor’s official form is a legal agreement.
+
+This repo lists **two** plugins: **HoloScript** (language + runtime) and
+**HoloMesh** (orchestration, messaging, board). Absorb, wallets, Studio,
+HoloLand, and the VS Code extension stay off this store. See
+[CATALOG.md](CATALOG.md).
 
 ## Status
 
-- Packaged: yes (HoloScript language plugin)
-- HoloAbsorb: held — not in `marketplace.json`
-- Tested locally: copy `plugins/holoscript` into `~/.cursor/plugins/local` then reload Cursor
-- Public GitHub repo: blocked until `gh auth login`
+- Packaged: yes (`holoscript`, `holomesh`)
+- Extra tiles removed: framework and runtime are folded in, not separate
+- HoloAbsorb: held
+- Local test: `node scripts/sync-local.mjs` then reload Cursor
+- Public GitHub: push when login works
 - [cursor.directory](https://cursor.directory/plugins/new): needs that GitHub URL
 - [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish): you click this
 
 ## 1. Refresh GitHub (one browser login)
 
-In a terminal:
-
 ```text
 gh auth login -h github.com
 ```
 
-Use the HoloScript product account if you have one. Do not name the publisher
-"Joseph" or old personal GitHub brands. Listing author is **HoloScript**.
+Publisher name is **HoloScript**, not a personal brand.
 
-Then tell an agent: "push the cursor plugin repo". They will create
-`holoscript-cursor-plugin` as a **public** repository and push `main`.
+Then tell an agent: "push the cursor plugin repo".
 
 ## 2. Community listing (no legal click)
 
-After the GitHub URL exists:
-
 1. Open https://cursor.directory/plugins/new
 2. Paste the repository URL
-3. Confirm the auto-detected plugin (`holoscript` only)
+3. Confirm **two** plugins: `holoscript`, `holomesh`
 
 ## 3. Official Cursor Marketplace (legal click — you)
 
 1. Open https://cursor.com/marketplace/publish
-2. Publisher: **HoloScript** (company / product, not your personal name)
+2. Publisher: **HoloScript**
 3. Repository URL: the public GitHub URL from step 1
 4. Read [Publisher Terms](https://cursor.com/marketplace-publisher-terms)
 5. Click **Submit Application** only if you accept those terms
@@ -49,36 +50,46 @@ After the GitHub URL exists:
 ### Terms that matter in plain language
 
 - The plugin install must stay **free**
-- The repo must stay **open source** with a permissive license (this one is MIT)
+- The repo must stay **open source** with a permissive license (MIT)
 - You are on the hook for support and for what the plugin does
 - Cursor reviews every listing and every later update by hand
 - They can reject with no reason and no promised wait time
-- Do not use the names "Cursor AI" or "Cursor Code" in our copy (say **Cursor**)
+- Say **Cursor**, not "Cursor AI" or "Cursor Code"
 
 ### Copy for the form (if it asks)
 
 **Display name:** HoloScript
 
-**Tagline:** Write, check, and compile HoloScript from Cursor.
+**Tagline:** HoloScript language and HoloMesh orchestration in Cursor.
 
 **Description:**
 
-HoloScript is a language for spatial and simulation work. This plugin
-connects Cursor to the hosted HoloScript MCP so the agent can author
-`.holo` files, validate them, generate scenes from a description, and
-compile to live export targets.
+Two free Cursor plugins in one repo:
 
-The plugin is free. Hosted MCP calls need an API key you set in
-Cursor → Plugins → Configure. No keys are stored in the repository.
+1. **HoloScript** — language for spatial and simulation work. Author `.holo`
+   scenes, `.hs` programs (including pipelines), and `.hsplus` brains;
+   stdlib and `@trait`s; compile through live dialect families; generate
+   and preview. Browser runtime (`@holoscript/runtime`) is included.
+   Hosted MCP needs an API key in Cursor → Plugins → Configure.
+
+2. **HoloMesh** — agent orchestration and messaging. Rooms, channels,
+   teams, board, and swarm via `@holoscript/mesh` and
+   `@holoscript/framework`. You bring any remote URL; omit it to stay
+   local. Not a wallet. Not HoloAbsorb.
+
+Domain packs (medical, robotics, and the rest) stay inside the language
+plugin. They are not separate store pages.
+
+Editor highlighting is the VS Code extension, not these plugins. No keys
+are stored in the repository.
 
 **Homepage:** https://holoscript.net
 
-**Logo:** `plugins/holoscript/assets/logo.svg` in this repo
+**Logo:** `plugins/holoscript/assets/logo.svg`
 
 **License:** MIT
 
 ## 4. After submit
 
-Nothing else is required from you. Review is manual. If they stall, the
-community listing on cursor.directory is still useful, and Teams users can
-import this repo as a private team marketplace without Cursor's public review.
+Nothing else is required from you. Review is manual. Teams can still import
+this repo without public review.

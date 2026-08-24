@@ -6,11 +6,31 @@ alwaysApply: false
 
 When editing `.holo`, `.hs`, or `.hsplus` files:
 
-- Treat HoloScript as a language. Do not regex-parse it or invent syntax.
-- Validate with the connected **holoscript** MCP (`validate_holoscript` /
-  `validate_composition` / `hs_diagnostics`) before claiming the file is valid.
-- Discover compile targets with `list_export_targets` or `tools/list`. Never
-  hardcode a compiler list or tool count.
-- Pass source to hosted tools as arguments. The hosted MCP cannot read local
-  absolute paths.
+- Treat HoloScript as a language with three source formats: `.holo` scenes,
+  `.hs` programs (and `pipeline "Name"` blocks), `.hsplus` brains. Related:
+  `*.test.hs` (native HoloTest), `holoscript.workspace.json`. Do not
+  regex-parse it or invent syntax. UAAL is a VM, not a fourth source format.
+- Language constructs include `composition`, `template`, `object`,
+  `environment`, `spatial_group`, `logic`, `@traits`, `function`, events,
+  animation, physics, `networked_object`, `@import` / `@export`,
+  `pipeline "Name"`, `brain` / `#brain` / `#target`, `schema` / `endpoint` /
+  `service`, domain keywords (`procedure`, `joint`, `sensor`, `lesson`,
+  `instrument` — not `healthcare {}` wrappers), Semantic2D `@` traits.
+  `get_syntax_reference` is scene-only. Prefer `@holoscript/std`. Do not
+  freeze inventories. Compile dialect **families** via the dialects skill;
+  confirm each target with `tools/list`.
+- Parse with `parse_holo`, `parse_hs`, or `parse_pipeline`. Convert with
+  `convert_format`. Explain with `explain_code`. Examples via `get_examples`.
+- Libraries: `@import` from `@holoscript/std`, relative modules, or
+  `@scope/name`. Domain trait packs via plugin discovery tools if present.
+  Workspace file: `holoscript.workspace.json`.
+- Validate with `validate_holoscript` / `hs_diagnostics` before claiming
+  the file is valid.
+- Discover compile targets with `list_export_targets` **and** `tools/list`.
+  Dedicated `compile_to_*` / `compile_pipeline` tools can exist beyond the
+  export-target list. Never hardcode a compiler list or tool count.
+- Import meshes with `import_gltf`. Preview with `render_preview`. Scene
+  graphs with live `holo_*` graph tools.
+- Pass source to hosted tools as arguments. Prefer a local language MCP
+  when it is connected; hosted MCP cannot read local absolute paths.
 - Do not put API keys, tokens, or `.env` values in source or in chat.

@@ -1,0 +1,17 @@
+---
+description: How to use HoloMesh (orchestration and messaging) in this workspace
+globs: "**/*.{ts,tsx,js,mjs,cjs}"
+alwaysApply: false
+---
+
+When importing `@holoscript/mesh`, `@holoscript/framework`, or
+`@holoscript/agent-protocol`:
+
+- This is **orchestration and messaging**, not HoloScript compile.
+- `.holo` / `.hs` / `.hsplus` belong to the **HoloScript** language plugin.
+- Mesh is a library: no default host, Redis, or signaling server.
+- Framework is v0-preview. Prefer installed types. Remote is caller-owned.
+- Do not hardcode orchestrator URLs or API keys. Do not treat economy
+  exports as a live wallet.
+- Agent messaging is `ChannelManager` / `AgentMessaging` from mesh.
+- Teams/board/swarm are framework subpaths.

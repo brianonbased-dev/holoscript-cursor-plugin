@@ -1,8 +1,8 @@
 {
   "name": "holoscript",
   "displayName": "HoloScript",
-  "version": "1.0.0",
-  "description": "Write, validate, generate, and compile HoloScript in Cursor. Connects to the hosted HoloScript MCP so agents can author .holo source, check it, and compile to live export targets.",
+  "version": "1.1.1",
+  "description": "HoloScript language for Cursor: .holo/.hs/.hsplus, stdlib, dialects, traits, generate, preview, HoloTest, compile (prefer local MCP when connected; hosted MCP optional), plus browser runtime. Not HoloMesh orchestration.",
   "author": {
     "name": "HoloScript"
   },
@@ -10,6 +10,9 @@
   "license": "MIT",
   "keywords": [
     "holoscript",
+    "hsplus",
+    "traits",
+    "stdlib",
     "3d",
     "simulation",
     "spatial",
@@ -26,6 +29,6 @@
         "description": "Bearer token for https://mcp.holoscript.net/mcp. Register a client at https://mcp.holoscript.net/oauth/register, then exchange it for an access token. The plugin does not store this value in the repository."
       }
     },
-    "required": ["HOLOSCRIPT_API_KEY"]
+    "required": []
   }
 }

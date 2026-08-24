@@ -113,7 +113,7 @@ if (marketplace) {
       errors.push(`${source}: logo missing (${manifest.logo})`);
     }
     const mcpRel = join(source, "mcp.json").replaceAll("\\", "/");
-    const mcp = json(mcpRel);
+    const mcp = existsSync(join(root, source, "mcp.json")) ? json(mcpRel) : null;
     const declared = new Set(
       Object.keys(manifest.variables?.properties || {}),
     );

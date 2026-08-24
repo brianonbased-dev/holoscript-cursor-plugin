@@ -1,0 +1,20 @@
+---
+description: How to use @holoscript/framework in this workspace
+globs: "**/*.{ts,tsx,js,mjs,cjs}"
+alwaysApply: false
+---
+
+When importing `@holoscript/framework` or its subpaths (`/board`, `/agents`,
+`/swarm`, `/bt`, `/skills`, `/learning`, `/economy`, `/negotiation`):
+
+- Treat it as a **v0-preview** npm package. Prefer installed TypeScript types
+  over remembered APIs.
+- Remote knowledge / federation is opt-in. Never hardcode a host, API key, or
+  private workspace. Caller supplies URL and key from their own env.
+- `defineAgent` roles are `architect`, `coder`, `researcher`, `reviewer`.
+- Self-improve scanners report tasks; they do not apply patches.
+- Economy exports are primitives, not a live wallet or public earn product.
+- `.holo` / `.hs` / `.hsplus` compile belongs to the **HoloScript language**
+  plugin, not this package.
+- Agent messaging and rooms belong to `@holoscript/mesh` in this same
+  **HoloMesh** plugin.

@@ -1,11 +1,13 @@
 # Support
 
-HoloScript maintains these plugins.
+HoloScript maintains these plugins (HoloScript language and HoloMesh).
 
 ## How to get help
 
-1. Confirm the hosted MCP is up: open `https://mcp.holoscript.net/health`
-2. Confirm your API key is set in Cursor under **Plugins → Configure**
+1. If you use hosted compile: confirm `https://mcp.holoscript.net/health`, then
+   set the API key under **Plugins → Configure**
+2. If you use a local language MCP already connected in Cursor, you do not
+   need that key
 3. Open an issue on this plugin repository (preferred)
 4. Product site: [holoscript.net](https://holoscript.net)
 

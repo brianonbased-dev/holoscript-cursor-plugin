@@ -1,56 +1,71 @@
-# HoloScript plugin for Cursor
+# HoloScript + HoloMesh plugins for Cursor
 
-Install this plugin so Cursor can write, check, and compile HoloScript.
+Two plugins for **this laptop first**: our agents use them in Cursor.
+Outside people seeing them on Marketplace is extra, not the point.
 
-This repository is a Cursor plugin marketplace. The plugin is free. It talks
-to the hosted HoloScript language MCP. You set an API key in Cursor. This
-repo does not contain secrets.
+Not one plugin per Holo* product. MIT. Free. No secrets in the repo.
 
-**HoloAbsorb is not in this listing.** Local ingest and cited questions
-exist, but paid Studio jobs, self-improve, “all languages,” and a 3D graph
-viewer are not a finished stranger-facing product yet. Absorb returns here
-only after those claims match the code and the plugin is Absorb-only (not
-the full HoloScript MCP).
+See [CATALOG.md](CATALOG.md) for the Holo* map. See [TEST.md](TEST.md).
 
-## Plugin
+**HoloAbsorb is not in this listing.** Wallets are not in this listing.
 
-### HoloScript
+## Plugins
 
-What it adds:
+### 1. HoloScript (language + browser runtime)
 
-- Hosted MCP at `https://mcp.holoscript.net/mcp`
-- Skills: compile, generate, hs
-- Slash commands: `/compile`, `/generate`, `/hs`
-- A rule that applies to `.holo`, `.hs`, and `.hsplus` files
+Hosted MCP at `https://mcp.holoscript.net/mcp`. Set `HOLOSCRIPT_API_KEY`
+in Cursor.
 
-Use it when you want Cursor to author a `.holo` file, validate it, or compile
-it to a live export target. Discover targets from the server. Do not assume a
-fixed compiler list.
+Source: `.holo` compositions, `.hs` programs (and `*.test.hs`), `.hsplus`
+brains. Stdlib, dialects, traits, generate, preview, HoloTest, compile.
+Browser runtime (`@holoscript/runtime`) is **bundled here**, not a separate
+store tile.
 
-## Install (this machine, while developing)
+Domain packs (medical, robotics, GIS, …) are discovered through the language
+MCP. They are not forty Marketplace plugins.
 
-1. Copy `plugins/holoscript` to `%USERPROFILE%\.cursor\plugins\local\holoscript`
-2. Reload Cursor (**Developer: Reload Window**)
-3. Open **Customize → Plugins → Configure** and set `HOLOSCRIPT_API_KEY`
+This does **not** install VS Code TextMate highlighting.
 
-Create a token by registering a client at
-`https://mcp.holoscript.net/oauth/register`, then exchanging it for an access
-token. Do not paste keys into chat or into this repository.
+### 2. HoloMesh (orchestration + messaging)
 
-## Install (Cursor Marketplace, after listing)
+Agent-to-agent messaging, rooms, CRDT collaboration, teams, board, swarm.
+npm `@holoscript/mesh` and `@holoscript/framework` (v0-preview).
+
+No hosted MCP in the public listing. You bring any remote URL and key, or
+stay local. **Not** a wallet. **Not** the laptop orchestrator.
+
+Commands include `/room`, `/holomesh`, `/messaging`, `/board`, `/agents`, `/framework`.
+Live team coordination uses `/room` when mesh tools are already in the session.
+
+## Install (this machine — this is the real product)
+
+```bash
+node scripts/sync-local.mjs
+```
+
+Reload Cursor (**Developer: Reload Window**). Hosted language MCP is optional:
+**Customize → Plugins → Configure** → `HOLOSCRIPT_API_KEY` only if you need
+the hosted compile server. This laptop already uses the local language MCP
+when Cursor has it connected.
+
+Register a client at `https://mcp.holoscript.net/oauth/register`, then
+exchange it for a token. Do not paste keys into chat or this repository.
+
+## Optional: Cursor Marketplace (outside exposure)
 
 1. Open **Customize** in Cursor
-2. Search **HoloScript**
-3. Install and set `HOLOSCRIPT_API_KEY` under **Configure**
+2. Search **HoloScript** and **HoloMesh**
+3. Install those two
+4. Language plugin only: set `HOLOSCRIPT_API_KEY`
 
-Until the official listing is approved, you can also import this GitHub
-repository as a Team marketplace (**Dashboard → Plugins → Import from Repo**).
+Until official review, Teams can import this GitHub repo
+(**Dashboard → Plugins → Import from Repo**).
 
 ## What this is not
 
-- Not a VS Code extension (that is a different store)
-- Not HoloAbsorb, HoloMesh, or internal laptop-only skills
-- Not a paid plugin. The install is free. Hosted language features may still need a key.
+- Not a VS Code extension
+- Not HoloAbsorb, not wallets, not Studio, not HoloLand as a Cursor plugin
+- Not a paid plugin. Hosted language features may still need a key.
 
 ## Privacy and support
 

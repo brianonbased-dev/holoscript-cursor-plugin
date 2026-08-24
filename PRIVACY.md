@@ -1,7 +1,11 @@
 # Privacy
 
-This plugin package is markdown, JSON, and an SVG logo. Installing it does
-not collect telemetry by itself.
+This repository lists two Cursor plugins (HoloScript language and HoloMesh).
+Files are markdown, JSON, and SVG. Installing them does not collect telemetry
+by itself.
+
+HoloMesh in this listing does **not** attach a hosted orchestrator. It teaches
+npm libraries. You only talk to a remote mesh if you add your own URL and key.
 
 ## What the hosted services see
 

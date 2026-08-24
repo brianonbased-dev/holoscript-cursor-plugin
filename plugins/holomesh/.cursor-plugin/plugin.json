@@ -1,0 +1,21 @@
+{
+  "name": "holomesh",
+  "displayName": "HoloMesh",
+  "version": "1.0.1",
+  "description": "HoloMesh for Cursor: live team room (join, board, claim, done), plus app libraries for messaging, orchestration, and swarm. Not a wallet. Not the HoloScript language compiler.",
+  "author": {
+    "name": "HoloScript"
+  },
+  "homepage": "https://holoscript.net",
+  "license": "MIT",
+  "keywords": [
+    "holomesh",
+    "holoscript",
+    "orchestration",
+    "agents",
+    "messaging",
+    "board",
+    "swarm"
+  ],
+  "logo": "assets/logo.svg"
+}

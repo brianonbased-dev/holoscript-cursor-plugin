@@ -4,16 +4,23 @@
     "name": "HoloScript"
   },
   "metadata": {
-    "description": "HoloScript language plugin for Cursor",
-    "version": "1.0.1"
+    "description": "HoloScript language and HoloMesh orchestration plugins for Cursor",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "holoscript",
       "source": "plugins/holoscript",
-      "description": "Write, validate, generate, and compile HoloScript from Cursor via the hosted MCP",
+      "description": "HoloScript language: stdlib, dialects, brains, traits, generate, compile (local MCP when connected, hosted optional), plus browser runtime",
       "category": "Developer Tools",
-      "tags": ["holoscript", "mcp", "3d", "simulation", "compile"]
+      "tags": ["holoscript", "mcp", "3d", "simulation", "compile", "traits", "runtime"]
+    },
+    {
+      "name": "holomesh",
+      "source": "plugins/holomesh",
+      "description": "HoloMesh: agent orchestration, messaging, rooms, team board, swarm via @holoscript/mesh and @holoscript/framework",
+      "category": "Developer Tools",
+      "tags": ["holomesh", "holoscript", "orchestration", "agents", "messaging", "board"]
     }
   ]
 }

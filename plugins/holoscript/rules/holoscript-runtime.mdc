@@ -1,0 +1,14 @@
+---
+description: How to use @holoscript/runtime in this workspace
+globs: "**/*.{ts,tsx,js,mjs,cjs}"
+alwaysApply: false
+---
+
+When importing `@holoscript/runtime` or its subpaths:
+
+- This is the **browser** execution package. Prefer installed types over memory.
+- Call `initRuntime()` when using the unified `runtime` object.
+- Scene loading lives under `@holoscript/runtime/browser` (and R3F/Three as
+  the installed README describes).
+- Compiling `.holo` / `.hs` / `.hsplus` is this same **HoloScript** plugin.
+- Agent knowledge, teams, messaging, and board are the **HoloMesh** plugin.
